@@ -1,0 +1,10 @@
+streamlit
+pytest
+pytest-mock
+coverage
+anthropic
+python-dotenv
+streamlit
+openai
+pytest
+pytest-cov
